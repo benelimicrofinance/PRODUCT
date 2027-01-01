@@ -25,7 +25,7 @@ export interface Product {
 export const collections: Collection[] = [
   {
     id: "lighting",
-    name: "Lighting",
+    name: "Lightings",
     slug: "lighting",
     description: "Sculptural forms that cast warmth and shadow",
     image: "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800&q=80",
